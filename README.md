@@ -8,7 +8,7 @@ Moonlit Focus combines a simple Pomodoro timer with cute animated BT21-inspired 
   <img 
     src="assets/moonlit-focus-preview.png"
     alt="Moonlit Focus Application Preview"
-    width="750"
+    width="300"
   />
 </p>
 
