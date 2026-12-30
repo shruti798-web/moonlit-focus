@@ -4,6 +4,14 @@ A cozy, pixel-art Pomodoro desktop application designed to make focused work ses
 
 Moonlit Focus combines a simple Pomodoro timer with cute animated BT21-inspired characters, relaxing visuals, and gentle sound effects to create a comfortable environment for studying, working, and taking breaks.
 
+<p align="center">
+  <img 
+    src="assets/moonlit-focus-preview.png"
+    alt="Moonlit Focus Application Preview"
+    width="750"
+  />
+</p>
+
 ## ✨ Features
 
 - **Pomodoro Timer:** 25-minute focus sessions to help maintain concentration.
