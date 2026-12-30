@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Moonlit Focus</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Responsive stylesheet -->
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+
+            <div class="brand">
+                <span class="moon-icon">☾</span>
+                <h1>Moonlit Focus</h1>
+            </div>
+
+            <button class="settings-btn" id="settingsBtn"
+                aria-label="Settings">
+                ⚙
+            </button>
+
+        </header>
+
+
+        <!-- Timer Section -->
+        <section class="timer-section">
+
+            <p class="session-label" id="sessionLabel">
+                TIME TO FOCUS
+            </p>
+
+            <div class="timer-display" id="timerDisplay">
+                25:00
+            </div>
+
+            <p class="timer-message" id="timerMessage">
+                One little step at a time ✨
+            </p>
+
+        </section>
+
+
+        <!-- Session Modes -->
+        <section class="session-modes">
+
+            <button class="mode-btn active" data-mode="focus">
+                Focus
+            </button>
+
+            <button class="mode-btn" data-mode="shortBreak">
+                Short Break
+            </button>
+
+            <button class="mode-btn" data-mode="longBreak">
+                Long Break
+            </button>
+
+        </section>
+
+
+        
+        <section class="character-section">
+           <div id="character" class="character focus"></div>
+        </section>
+
+
+
+        <!-- Timer Controls -->
+        <section class="timer-controls">
+
+            <button class="control-btn reset-btn" id="resetBtn">
+                ↺
+            </button>
+
+            <button class="control-btn start-btn" id="startBtn">
+                Start
+            </button>
+
+            <button class="control-btn skip-btn" id="skipBtn">
+                ↠
+            </button>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            Made with ♡ and a little moonlight
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

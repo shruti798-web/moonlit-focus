@@ -1,0 +1,20 @@
+{
+  "name": "moonlit-focus",
+  "version": "1.0.0",
+  "description": "A cozy pixel-art Pomodoro timer featuring COOKY and TATA",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [
+    "pomodoro",
+    "timer",
+    "electron",
+    "pixel-art"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^YOUR_INSTALLED_VERSION"
+  }
+}
